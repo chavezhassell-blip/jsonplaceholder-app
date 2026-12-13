@@ -1,0 +1,19 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #f5f6fa; color: #222; }
+.container { max-width: 900px; margin: 0 auto; padding: 1.5rem; }
+.navbar { display: flex; gap: 1rem; padding: 1rem 1.5rem; background: #1e293b; }
+.navbar a { color: #cbd5e1; text-decoration: none; }
+.navbar a.active { color: #fff; font-weight: bold; }
+.hero { text-align: center; padding: 3rem 0; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1rem; }
+.card { background: #fff; padding: 1rem; border-radius: 8px; box-shadow: 0 1px 4px rgba(0,0,0,.1); margin-bottom: 1rem; }
+.acciones { display: flex; gap: .5rem; flex-wrap: wrap; }
+.btn, button { background: #2563eb; color: #fff; border: 0; padding: .5rem 1rem; border-radius: 6px; cursor: pointer; text-decoration: none; }
+button.peligro { background: #dc2626; }
+.form { display: flex; flex-direction: column; gap: .5rem; background: #fff; padding: 1rem; border-radius: 8px; margin-bottom: 1.5rem; }
+input, textarea { padding: .5rem; border: 1px solid #cbd5e1; border-radius: 6px; font: inherit; }
+.error { color: #dc2626; margin: 0; }
+.mensaje { padding: .75rem 1rem; border-radius: 6px; margin: 1rem 0; }
+.mensaje.exito { background: #dcfce7; color: #166534; }
+.mensaje.error { background: #fee2e2; color: #991b1b; }
+.mensaje.info { background: #e0f2fe; color: #075985; }
